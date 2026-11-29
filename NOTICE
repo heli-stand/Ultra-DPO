@@ -1,0 +1,15 @@
+Ultra-DPO
+Copyright 2026 The Ultra-DPO authors.
+
+ultra_dpo.py includes code adapted from TRL 0.17.0:
+https://github.com/huggingface/trl/blob/v0.17.0/trl/trainer/dpo_trainer.py
+Copyright 2020-2025 The HuggingFace Team. All rights reserved.
+Licensed under the Apache License, Version 2.0; see LICENSE.
+
+PyTorch, Transformers, TRL, Accelerate, Datasets, DeepSpeed, vLLM,
+Hugging Face Hub, the OpenAI Python SDK, PyArrow, NumPy, pandas,
+packaging, SentencePiece, TensorBoard, tqdm, Rich, and the Ninja Python
+distribution are dependencies installed separately. Core project
+acknowledgements are provided in README.md.
+Downloaded model weights and datasets retain their respective licenses;
+the repository's license does not relicense those artifacts.

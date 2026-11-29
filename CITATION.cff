@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use Ultra-DPO, please cite our paper."
+type: software
+title: "Ultra-DPO: Reimagining LLM Alignment as a Semi-Supervised Task"
+authors:
+  - family-names: He
+    given-names: Li
+  - family-names: Guo
+    given-names: Jiaxian
+  - family-names: Wang
+    given-names: Yaqing
+  - family-names: Yang
+    given-names: Yue
+  - family-names: Zhao
+    given-names: He
+  - family-names: Wan
+    given-names: Stephen
+  - family-names: Wang
+    given-names: Dadong
+  - family-names: Yao
+    given-names: Lina
+  - family-names: Liu
+    given-names: Tongliang
+repository-code: "https://github.com/heli-stand/Ultra-DPO"
+license: Apache-2.0
+preferred-citation:
+  type: conference-paper
+  title: "Ultra-DPO: Reimagining LLM Alignment as a Semi-Supervised Task"
+  authors:
+    - family-names: He
+      given-names: Li
+    - family-names: Guo
+      given-names: Jiaxian
+    - family-names: Wang
+      given-names: Yaqing
+    - family-names: Yang
+      given-names: Yue
+    - family-names: Zhao
+      given-names: He
+    - family-names: Wan
+      given-names: Stephen
+    - family-names: Wang
+      given-names: Dadong
+    - family-names: Yao
+      given-names: Lina
+    - family-names: Liu
+      given-names: Tongliang
+  collection-title: "Advances in Neural Information Processing Systems"
+  year: 2026
+  url: "https://openreview.net/forum?id=11tDIVzbAR"

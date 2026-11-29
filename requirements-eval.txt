@@ -1,0 +1,11 @@
+# Install in a separate environment: vLLM 0.8.3 requires torch 2.6.0.
+torch==2.6.0
+vllm==0.8.3
+transformers==4.53.1
+datasets==3.4.1
+pyarrow==19.0.1
+openai==1.68.2
+numpy==1.26.4
+pandas==2.2.3
+sentencepiece==0.2.0
+huggingface-hub==0.33.4
